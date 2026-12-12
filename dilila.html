@@ -4,238 +4,175 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dilila — The Beauty of a Real-Life Barbie | MIDNIGHT.NEWS</title>
+  <title>Dilila — Midnight News</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 
   <style>
-    :root {
-      --bg: #262626;
-      --panel: #191c19;
-      --green: #78d99a;
-      --white: #f3f2ec;
-      --muted: #92988f;
-      --line: #414141;
-    }
-
     * {
+      box-sizing: border-box;
       margin: 0;
       padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
     }
 
     body {
-      background: var(--bg);
-      color: var(--white);
+      background: #262626;
+      color: #f3f2ec;
       font-family: 'DM Sans', sans-serif;
-      line-height: 1.7;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .topline {
-      padding: 12px 6%;
-      border-bottom: 1px solid var(--line);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-family: 'DM Mono', monospace;
-      font-size: 10px;
-      letter-spacing: 1.5px;
-      color: var(--muted);
+      line-height: 1.8;
     }
 
     header {
-      padding: 30px 6%;
-      border-bottom: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 7%;
+      border-bottom: 1px solid #414141;
     }
 
     .logo {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(27px, 4vw, 42px);
+      color: #f3f2ec;
+      text-decoration: none;
+      font-family: 'DM Mono', monospace;
+      font-size: 13px;
       letter-spacing: 2px;
-      font-weight: 500;
     }
 
-    .tagline {
-      color: var(--muted);
+    .header-label {
+      color: #92988f;
       font-family: 'DM Mono', monospace;
       font-size: 10px;
-      letter-spacing: 2px;
-      margin-top: 4px;
+      letter-spacing: 1.5px;
     }
 
     main {
-      max-width: 900px;
-      width: 88%;
+      max-width: 1000px;
+      width: 86%;
       margin: 65px auto 100px;
     }
 
     .category {
+      color: #78d99a;
       font-family: 'DM Mono', monospace;
       font-size: 10px;
       letter-spacing: 2px;
-      color: var(--green);
       margin-bottom: 18px;
     }
 
     h1 {
       font-family: 'Playfair Display', serif;
-      font-size: clamp(34px, 6vw, 58px);
-      line-height: 1.15;
       font-weight: 400;
-      max-width: 800px;
+      font-size: clamp(35px, 6vw, 65px);
+      line-height: 1.12;
+      letter-spacing: -1px;
+      max-width: 850px;
       margin-bottom: 22px;
     }
 
-    .subtitle {
-      color: #c1c3bb;
-      font-size: 15px;
+    .intro {
+      color: #b9b9b0;
+      font-size: 14px;
       max-width: 680px;
-      margin-bottom: 35px;
+      margin-bottom: 42px;
     }
 
     .hero-image {
       width: 100%;
       display: block;
-      aspect-ratio: 16 / 9;
-      object-fit: cover;
-      margin-bottom: 14px;
-    }
-
-    .image-caption {
-      font-family: 'DM Mono', monospace;
-      color: var(--muted);
-      font-size: 9px;
-      letter-spacing: 1px;
       margin-bottom: 55px;
+      object-fit: cover;
     }
 
-    .article-body {
+    .article-section {
       max-width: 720px;
-      margin: auto;
+      margin: 0 auto 48px;
     }
 
-    .article-body p {
-      color: #d0d0c9;
-      font-size: 15px;
-      line-height: 1.95;
-      margin-bottom: 24px;
-    }
-
-    .article-body h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: 29px;
-      font-weight: 400;
-      margin: 52px 0 18px;
-      color: var(--white);
-    }
-
-    .article-body h3 {
+    h2 {
       font-family: 'DM Mono', monospace;
-      font-size: 11px;
-      letter-spacing: 1.5px;
-      color: var(--green);
-      margin: 35px 0 15px;
+      font-size: 12px;
       font-weight: 400;
+      letter-spacing: 2px;
+      color: #78d99a;
+      margin-bottom: 20px;
+    }
+
+    p {
+      color: #d0d0c8;
+      font-size: 14px;
+      margin-bottom: 18px;
     }
 
     .video-container {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      margin: 22px 0 28px;
+      width: min(75%, 580px);
+      margin: 22px auto 30px;
+      background: #111;
       overflow: hidden;
+    }
+
+    .video-container video {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
       background: #111;
     }
 
-    .video-container iframe {
-      width: 100%;
-      height: 100%;
-      border: 0;
-      display: block;
-    }
-
     .closing {
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-      padding: 30px 0;
+      border-top: 1px solid #414141;
+      padding-top: 30px;
       margin-top: 60px;
-      font-family: 'Playfair Display', serif;
-      font-size: 23px;
-      line-height: 1.5;
-      color: var(--white);
     }
 
     .back-link {
       display: inline-block;
-      margin-top: 45px;
-      color: var(--green);
+      color: #78d99a;
+      text-decoration: none;
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
-      letter-spacing: 1.5px;
-      transition: opacity 0.3s;
+      font-size: 11px;
+      letter-spacing: 1px;
+      margin-top: 25px;
     }
 
     .back-link:hover {
-      opacity: 0.65;
+      color: #f3f2ec;
     }
 
     footer {
-      border-top: 1px solid var(--line);
-      padding: 35px 6%;
+      border-top: 1px solid #414141;
+      padding: 25px 7%;
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .footer-logo {
-      font-family: 'Playfair Display', serif;
-      font-size: 20px;
-    }
-
-    .footer-note {
+      color: #92988f;
       font-family: 'DM Mono', monospace;
-      font-size: 9px;
-      letter-spacing: 1.3px;
-      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 1px;
     }
 
     @media (max-width: 600px) {
-      .topline {
-        font-size: 8px;
-      }
-
       header {
-        padding: 25px 6%;
+        padding: 20px 6%;
       }
 
       main {
-        margin-top: 45px;
+        width: 88%;
+        margin-top: 42px;
       }
 
-      .article-body p {
-        font-size: 14px;
+      .hero-image {
+        margin-bottom: 38px;
       }
 
-      .article-body h2 {
-        font-size: 25px;
+      .video-container {
+        width: 100%;
       }
 
       footer {
-        flex-direction: column;
-        align-items: flex-start;
+        padding: 22px 6%;
+        gap: 15px;
+        flex-wrap: wrap;
       }
     }
   </style>
@@ -243,138 +180,108 @@
 
 <body>
 
-  <div class="topline">
-    <span>INDEPENDENT DIGITAL MAGAZINE</span>
-    <span id="tokyo-clock">TOKYO — --:--:--</span>
-  </div>
-
   <header>
-    <a href="./index.html">
-      <div class="logo">MIDNIGHT.NEWS</div>
-      <div class="tagline">EVERY HOUR HAS A STORY.</div>
+    <a class="logo" href="https://chrissy-xin.github.io/MIDNIGHT.NEWS/">
+      MIDNIGHT.NEWS
     </a>
+    <span class="header-label">CULTURE &amp; IDENTITY</span>
   </header>
 
   <main>
 
-    <div class="category">
-      THE AESTHETIC IDENTITY / BEAUTY & CULTURE
-    </div>
+    <div class="category">03 / BEAUTY &amp; CULTURE</div>
 
     <h1>DILILA — THE BEAUTY OF A REAL-LIFE BARBIE</h1>
 
-    <p class="subtitle">
-      Some people follow beauty trends. Others create an identity that becomes instantly recognisable.
-      Discover the aesthetic, the inspiration and the identity behind the image.
+    <p class="intro">
+      A closer look at Dilila (迪丽拉), her distinctive doll-inspired
+      aesthetic and the visual identity that made her recognisable.
     </p>
 
     <img
-      src="./dilila-feature-landscape.png"
-      alt="Dilila — The Aesthetic Identity"
       class="hero-image"
+      src="./dilila-feature-landscape.png"
+      alt="Dilila feature photograph"
     >
 
-    <div class="image-caption">
-      FEATURE STORY — DILILA (迪丽拉)
-    </div>
-
-    <article class="article-body">
-
-      <p>
-        There are certain images that stay with us. Not simply because they are unusual,
-        but because they create an entire visual identity of their own.
-        Dilila, known by her Chinese name 迪丽拉, is recognised for a distinctive
-        Barbie-inspired appearance that has attracted attention across social media.
-      </p>
+    <section class="article-section">
 
       <h2>HER FIRST APPEARANCES</h2>
 
       <div class="video-container">
-        <iframe
-          src="https://www.youtube.com/embed/TE9vatfRTa0?start=191&end=699&rel=0"
-          title="Dilila — Her First Appearances"
-          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen>
-        </iframe>
+        <video
+          controls
+          preload="metadata"
+          poster="./dilila-video-thumbnail.jpg"
+          playsinline
+        >
+          <source src="./dilila-excerpt.mp4" type="video/mp4">
+          Your browser does not support the video element.
+        </video>
       </div>
 
       <p>
-        This footage offers a glimpse into Dilila's earlier public appearances
-        and the image that introduced her to audiences. Looking back at these
-        moments provides a way to explore how her distinctive public identity
-        developed over time.
+        Dilila's public image introduced an aesthetic that stood apart
+        from the ordinary. Her appearances brought together a carefully
+        recognisable visual style and a doll-inspired presentation.
       </p>
+
+    </section>
+
+    <section class="article-section">
 
       <h2>THE BARBIE INSPIRATION</h2>
 
       <p>
-        Barbie has long represented a world of fashion, imagination and visual
-        expression. Her recognisable style has influenced generations of fashion
-        and beauty references.
+        The Barbie influence is central to Dilila's visual identity.
+        From the styling to the overall presentation, her look draws
+        on the familiar visual language of a fashion doll.
       </p>
 
       <p>
-        Dilila's public image draws on that doll-inspired visual world.
-        From the styling to the overall presentation, the influence is visible
-        in an aesthetic that is immediately recognisable.
+        Rather than blending into conventional beauty trends, her
+        aesthetic creates a distinctive image that audiences can
+        immediately recognise.
       </p>
+
+    </section>
+
+    <section class="article-section">
 
       <h2>THE AESTHETIC IDENTITY</h2>
 
       <p>
-        An aesthetic can become a form of expression. It can communicate
-        inspiration, creativity and the kind of world someone chooses to present.
+        An aesthetic can become a signature. In Dilila's case, the
+        doll-inspired image is more than a styling choice; it is the
+        defining visual element of her public persona.
       </p>
 
       <p>
-        What makes Dilila an interesting subject for beauty and culture is
-        the distinctiveness of her public image. Rather than simply following
-        a passing trend, she is associated with a visual identity that invites
-        curiosity and conversation.
+        Her story offers an interesting look at the relationship
+        between beauty, self-presentation and the identities people
+        create in the public eye.
       </p>
 
-      <div class="closing">
-        Every image tells a story. Every aesthetic leaves an impression.
-      </div>
+    </section>
 
-      <a href="./beauty-culture.html" class="back-link">
-        ← BACK TO THE AESTHETIC IDENTITY
+    <section class="article-section closing">
+
+      <p>
+        Every image tells a story. Every identity leaves an impression.
+      </p>
+
+      <a class="back-link" href="./beauty-culture.html">
+        ← BACK TO THE FEATURE
       </a>
 
-    </article>
+    </section>
+
   </main>
 
   <footer>
-    <div>
-      <div class="footer-logo">MIDNIGHT.NEWS</div>
-      <div class="footer-note">EVERY HOUR HAS A STORY.</div>
-    </div>
-
-    <div class="footer-note">
-      AN INDEPENDENT PUBLICATION BY XIN ASIA
-    </div>
+    <span>© XIN ASIA</span>
+    <span>MIDNIGHT.NEWS — EVERY HOUR HAS A STORY.</span>
   </footer>
-
-  <script>
-    function updateTokyoClock() {
-      const now = new Date();
-
-      const time = new Intl.DateTimeFormat('en-GB', {
-        timeZone: 'Asia/Tokyo',
-        hour: '2-digit',
-        minute: '2-digit',
-        second: '2-digit',
-        hour12: false
-      }).format(now);
-
-      document.getElementById('tokyo-clock').textContent =
-        'TOKYO — ' + time;
-    }
-
-    updateTokyoClock();
-    setInterval(updateTokyoClock, 1000);
-  </script>
 
 </body>
 </html>
