@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Amanda King — A MIDNIGHT.NEWS travel feature.">
+<meta name="description" content="Amanda King — MIDNIGHT.NEWS Travel Feature">
 <title>My Favourite Travel Influencer — Amanda King | MIDNIGHT.NEWS</title>
 
 <style>
@@ -15,8 +15,7 @@
 }
 
 :root {
-  --bg: #262626;
-  --panel: #191c19;
+  --bg: #000000;
   --green: #78d99a;
   --white: #f3f2ec;
   --muted: #92988f;
@@ -69,21 +68,29 @@ main {
 }
 
 .intro {
-  padding: 45px 0 35px;
+  padding: 50px 0 35px;
+}
+
+.eyebrow {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
 }
 
 .category {
   color: var(--green);
   font-size: 10px;
   letter-spacing: 2px;
+  margin-bottom: 22px;
 }
 
 h1 {
   font-family: Georgia, serif;
-  font-size: clamp(38px, 7vw, 76px);
+  font-size: clamp(42px, 7vw, 76px);
   font-weight: normal;
-  line-height: 1.05;
-  margin: 18px 0;
+  line-height: 1.08;
+  margin-bottom: 20px;
 }
 
 .subtitle {
@@ -92,12 +99,22 @@ h1 {
   letter-spacing: 2px;
 }
 
+/* ONE COMPLETE EDITORIAL BOX */
+
+.feature-box {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: #000;
+}
+
+/* COVER IMAGE */
+
 .cover-wrap {
   position: relative;
   width: 100%;
-  height: 480px;
+  height: 380px;
   overflow: hidden;
-  background: var(--panel);
+  background: #080808;
 }
 
 .cover-wrap::before {
@@ -116,48 +133,47 @@ h1 {
   object-fit: contain;
 }
 
-.caption {
-  text-align: right;
-  color: var(--muted);
-  font-size: 9px;
-  letter-spacing: 1px;
-  margin-top: 10px;
+/* STORY */
+
+.story-content {
+  padding: 32px 35px 15px;
 }
 
-/* ARTICLE */
-
-.story {
-  max-width: 720px;
-  margin: 65px auto;
-}
-
-.story p {
-  color: #d0d0c9;
-  font-family: Georgia, serif;
-  font-size: 18px;
-  line-height: 1.9;
-  margin-bottom: 24px;
+.story-content p {
+  color: #c6c6c0;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 14px;
 }
 
 blockquote {
   border-left: 2px solid var(--green);
-  padding: 20px 25px;
-  margin: 40px 0;
+  padding-left: 22px;
+  margin: 25px 0;
   color: var(--green);
   font-family: Georgia, serif;
-  font-size: 25px;
+  font-size: 23px;
+  font-style: italic;
   line-height: 1.5;
 }
 
-/* FEATURED VIDEOS */
+.editorial-note {
+  color: #666b65;
+  font-family: monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 25px;
+}
+
+/* VIDEOS INSIDE THE SAME BOX */
 
 .video-section {
-  max-width: 900px;
-  margin: 85px auto 0;
+  padding: 35px 35px 40px;
+  margin-top: 15px;
 }
 
 .video-heading {
-  margin-bottom: 30px;
+  margin-bottom: 25px;
 }
 
 .video-heading span {
@@ -168,9 +184,9 @@ blockquote {
 
 .video-heading h2 {
   font-family: Georgia, serif;
-  font-size: 36px;
+  font-size: 34px;
   font-weight: normal;
-  margin-top: 10px;
+  margin-top: 12px;
 }
 
 .video-grid {
@@ -180,7 +196,7 @@ blockquote {
 }
 
 .video-card {
-  background: var(--panel);
+  background: #101010;
   border: 1px solid var(--line);
 }
 
@@ -231,6 +247,8 @@ blockquote {
   letter-spacing: 1px;
 }
 
+/* FOOTER */
+
 .endline {
   border-top: 1px solid var(--line);
   padding-top: 25px;
@@ -257,12 +275,40 @@ footer a {
 }
 
 @media(max-width:650px) {
+  header {
+    padding: 22px 5%;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .header-note {
+    font-size: 8px;
+  }
+
   main {
     width: 90%;
   }
 
   .cover-wrap {
-    height: 400px;
+    height: 300px;
+  }
+
+  .story-content {
+    padding: 25px 20px 10px;
+  }
+
+  .story-content p {
+    font-size: 14px;
+  }
+
+  blockquote {
+    font-size: 20px;
+  }
+
+  .video-section {
+    padding: 25px 20px 30px;
   }
 
   .video-grid {
@@ -271,10 +317,6 @@ footer a {
 
   .video-heading h2 {
     font-size: 29px;
-  }
-
-  .story p {
-    font-size: 16px;
   }
 
   footer {
@@ -298,127 +340,147 @@ footer a {
 
 <section class="intro">
 
+  <div class="eyebrow">THE PEOPLE BEHIND THE PLACES.</div>
+
   <div class="category">People · Travel · Inspiration</div>
 
-  <h1>MY FAVOURITE<br>TRAVEL INFLUENCER</h1>
+  <h1>MY FAVOURITE TRAVEL INFLUENCER</h1>
 
   <div class="subtitle">AMANDA KING · TRAVEL CREATOR</div>
 
 </section>
 
-<div class="cover-wrap">
-  <img
-    class="cover"
-    src="./amanda-king.png"
-    alt="Amanda King">
-</div>
+<!-- COMPLETE FEATURE BOX -->
 
-<div class="caption">AMANDA KING · TRAVEL CREATOR</div>
+<section class="feature-box">
 
-<article class="story">
+  <!-- COVER IMAGE -->
 
-  <p>
-    Travel is more than visiting beautiful places. It is about
-    discovering new cultures, collecting experiences and seeing
-    the world from a different perspective.
-  </p>
-
-  <p>
-    Amanda King is a travel creator whose journeys offer a glimpse
-    into destinations, everyday discoveries and the little details
-    that make travelling memorable. Her content celebrates the
-    experience of exploring somewhere new.
-  </p>
-
-  <blockquote>
-    “The world is full of places waiting to become your favourite.”
-  </blockquote>
-
-</article>
-
-<section class="video-section">
-
-  <div class="video-heading">
-    <span>TRAVEL · WATCHLIST</span>
-    <h2>Featured Videos</h2>
+  <div class="cover-wrap">
+    <img
+      class="cover"
+      src="./amanda-king.png"
+      alt="Amanda King">
   </div>
 
-  <div class="video-grid">
+  <!-- STORY CONTENT -->
 
-    <article class="video-card">
+  <article class="story-content">
 
-      <div class="video-frame">
-        <iframe
-          src="https://www.youtube-nocookie.com/embed/kCeeTUSm4eo"
-          title="Emirates cabin crew Shanghai vlog"
-          loading="lazy"
-          allowfullscreen>
-        </iframe>
-      </div>
+    <p>
+      Travel is more than visiting beautiful places. It is about
+      discovering new cultures, collecting experiences and seeing
+      the world from a different perspective.
+    </p>
 
-      <div class="video-info">
+    <p>
+      Amanda King is a travel creator whose journeys offer a glimpse
+      into destinations, everyday discoveries and the little details
+      that make travelling memorable. Her content celebrates the
+      experience of exploring somewhere new.
+    </p>
 
-        <div class="video-category">
-          Travel · Behind the scenes
+    <blockquote>
+      “The world is full of places waiting to become your favourite.”
+    </blockquote>
+
+    <div class="editorial-note">
+      A MIDNIGHT NEWS EDITORIAL FEATURE
+    </div>
+
+  </article>
+
+  <!-- FEATURED VIDEOS -->
+
+  <section class="video-section">
+
+    <div class="video-heading">
+      <span>TRAVEL · BEHIND THE SCENES</span>
+      <h2>Featured Videos</h2>
+    </div>
+
+    <div class="video-grid">
+
+      <!-- VIDEO 01 -->
+
+      <article class="video-card">
+
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/kCeeTUSm4eo"
+            title="Emirates cabin crew Shanghai vlog"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
         </div>
 
-        <h3>
-          Behind The Scenes as EMIRATES CABIN CREW -
-          Things you DONT see as a Passenger ✨ Shanghai Vlog ✨
-        </h3>
+        <div class="video-info">
 
-        <p>Featured video</p>
+          <div class="video-category">
+            Travel · Behind the scenes
+          </div>
 
-        <a class="watch"
-           href="https://www.youtube.com/watch?v=kCeeTUSm4eo"
-           target="_blank"
-           rel="noopener noreferrer">
-          WATCH ON YOUTUBE →
-        </a>
+          <h3>
+            Behind The Scenes as EMIRATES CABIN CREW -
+            Things you DONT see as a Passenger ✨ Shanghai Vlog ✨
+          </h3>
 
-      </div>
+          <p>Featured video</p>
 
-    </article>
+          <a class="watch"
+             href="https://www.youtube.com/watch?v=kCeeTUSm4eo"
+             target="_blank"
+             rel="noopener noreferrer">
+            WATCH ON YOUTUBE →
+          </a>
 
-    <article class="video-card">
-
-      <div class="video-frame">
-        <iframe
-          src="https://www.youtube-nocookie.com/embed/_-b3kdiSETI"
-          title="Featured travel video"
-          loading="lazy"
-          allowfullscreen>
-        </iframe>
-      </div>
-
-      <div class="video-info">
-
-        <div class="video-category">
-          Travel · Watchlist
         </div>
 
-        <h3>Featured travel video</h3>
+      </article>
 
-        <p>Featured video</p>
+      <!-- VIDEO 02 -->
 
-        <a class="watch"
-           href="https://www.youtube.com/watch?v=_-b3kdiSETI"
-           target="_blank"
-           rel="noopener noreferrer">
-          WATCH ON YOUTUBE →
-        </a>
+      <article class="video-card">
 
-      </div>
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/_-b3kdiSETI"
+            title="Featured travel video"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+        </div>
 
-    </article>
+        <div class="video-info">
 
-  </div>
+          <div class="video-category">
+            Travel · Watchlist
+          </div>
+
+          <h3>Featured travel video</h3>
+
+          <p>Featured video</p>
+
+          <a class="watch"
+             href="https://www.youtube.com/watch?v=_-b3kdiSETI"
+             target="_blank"
+             rel="noopener noreferrer">
+            WATCH ON YOUTUBE →
+          </a>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </section>
 
 </section>
 
 <div class="endline">
-  <span>MIDNIGHT NEWS · PEOPLE · TRAVEL</span>
-  <span>A MIDNIGHT NEWS EDITORIAL FEATURE</span>
+  <span>MIDNIGHT.NEWS · PEOPLE</span>
+  <span>TRAVEL · INSPIRATION</span>
 </div>
 
 </main>
