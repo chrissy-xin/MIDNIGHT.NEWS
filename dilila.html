@@ -53,6 +53,25 @@
       margin: 65px auto 100px;
     }
 
+    .back-top {
+      display: inline-block;
+      color: #78d99a;
+      text-decoration: none;
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 1px;
+      margin-bottom: 45px;
+    }
+
+    .back-top:hover,
+    .back-link:hover {
+      color: #f3f2ec;
+    }
+
+    .intro {
+      margin-bottom: 35px;
+    }
+
     .category {
       color: #78d99a;
       font-family: 'DM Mono', monospace;
@@ -71,36 +90,65 @@
       margin-bottom: 22px;
     }
 
-    .intro {
+    .subtitle {
+      color: #92988f;
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 1.5px;
+    }
+
+    .intro-text {
       color: #b9b9b0;
       font-size: 14px;
       max-width: 680px;
-      margin-bottom: 42px;
+      margin-top: 25px;
+    }
+
+    .hero-image-wrap {
+      width: 100%;
+      margin-bottom: 65px;
+      background: #191c19;
+      overflow: hidden;
     }
 
     .hero-image {
       width: 100%;
       display: block;
-      margin-bottom: 55px;
       object-fit: cover;
       filter: brightness(72%) contrast(108%);
     }
 
+    .image-caption {
+      text-align: right;
+      color: #92988f;
+      font-family: 'DM Mono', monospace;
+      font-size: 9px;
+      letter-spacing: 1px;
+      margin-top: 12px;
+    }
+
     .article-section {
       max-width: 720px;
-      margin: 0 auto 48px;
+      margin: 0 auto 55px;
+    }
+
+    .section-number {
+      color: #78d99a;
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 2px;
+      margin-bottom: 14px;
     }
 
     h2 {
-      font-family: 'DM Mono', monospace;
-      font-size: 12px;
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
       font-weight: 400;
-      letter-spacing: 2px;
-      color: #78d99a;
-      margin-bottom: 20px;
+      line-height: 1.3;
+      margin-bottom: 22px;
     }
 
-    p {
+    .article-section p {
       color: #d0d0c8;
       font-size: 14px;
       margin-bottom: 18px;
@@ -109,7 +157,14 @@
     .closing {
       border-top: 1px solid #414141;
       padding-top: 30px;
-      margin-top: 60px;
+      margin-top: 70px;
+    }
+
+    .closing p {
+      font-family: 'Playfair Display', serif;
+      font-size: 21px;
+      color: #f3f2ec;
+      line-height: 1.6;
     }
 
     .back-link {
@@ -119,11 +174,7 @@
       font-family: 'DM Mono', monospace;
       font-size: 11px;
       letter-spacing: 1px;
-      margin-top: 25px;
-    }
-
-    .back-link:hover {
-      color: #f3f2ec;
+      margin-top: 20px;
     }
 
     footer {
@@ -147,8 +198,16 @@
         margin-top: 42px;
       }
 
-      .hero-image {
-        margin-bottom: 38px;
+      .back-top {
+        margin-bottom: 35px;
+      }
+
+      .hero-image-wrap {
+        margin-bottom: 45px;
+      }
+
+      h2 {
+        font-size: 27px;
       }
 
       footer {
@@ -171,80 +230,118 @@
 
   <main>
 
-    <div class="category">03 / BEAUTY &amp; CULTURE</div>
+    <a class="back-top" href="./beauty-culture.html">
+      ← BACK TO BEAUTY &amp; CULTURE
+    </a>
 
-    <h1>DILILA — THE BEAUTY OF A REAL-LIFE BARBIE</h1>
+    <!-- INTRODUCTION -->
 
-    <p class="intro">
-      A closer look at Dilila (迪丽拉), her distinctive doll-inspired
-      aesthetic and the visual identity that made her recognisable.
-    </p>
+    <section class="intro">
 
-    <img
-      class="hero-image"
-      src="./dilila-feature-landscape.png"
-      alt="Dilila feature photograph"
-    >
+      <div class="category">03 / BEAUTY &amp; CULTURE</div>
 
-    <section class="article-section">
+      <h1>DILILA — THE BEAUTY OF A REAL-LIFE BARBIE</h1>
 
-      <h2>HER FIRST APPEARANCES</h2>
+      <div class="subtitle">DILILA · 迪丽拉</div>
 
-      <p>
-        Dilila's public image introduced an aesthetic that stood apart
-        from the ordinary. Her appearances brought together a
-        recognisable visual style and a doll-inspired presentation.
+      <p class="intro-text">
+        A closer look at Dilila (迪丽拉), her distinctive doll-inspired
+        aesthetic and the visual identity that made her recognisable.
       </p>
 
     </section>
 
-    <section class="article-section">
+    <!-- FEATURE IMAGE -->
 
-      <h2>THE BARBIE INSPIRATION</h2>
+    <div class="hero-image-wrap">
 
-      <p>
-        The Barbie influence is central to Dilila's visual identity.
-        From the styling to the overall presentation, her look draws
-        on the familiar visual language of a fashion doll.
-      </p>
+      <img
+        class="hero-image"
+        src="./dilila-feature-landscape.png"
+        alt="Dilila feature photograph"
+      >
 
-      <p>
-        Rather than blending into conventional beauty trends, her
-        aesthetic creates a distinctive image that audiences can
-        immediately recognise.
-      </p>
+    </div>
 
-    </section>
+    <div class="image-caption">
+      A MIDNIGHT NEWS EDITORIAL FEATURE
+    </div>
 
-    <section class="article-section">
+    <!-- ARTICLE -->
 
-      <h2>THE AESTHETIC IDENTITY</h2>
+    <article>
 
-      <p>
-        An aesthetic can become a signature. In Dilila's case, the
-        doll-inspired image is a defining visual element of her
-        public persona.
-      </p>
+      <section class="article-section">
 
-      <p>
-        Her story offers an interesting look at the relationship
-        between beauty, self-presentation and the identities people
-        create in the public eye.
-      </p>
+        <div class="section-number">01 — FIRST IMPRESSIONS</div>
 
-    </section>
+        <h2>Her First Appearances</h2>
 
-    <section class="article-section closing">
+        <p>
+          Dilila's public image introduced an aesthetic that stood apart
+          from the ordinary. Her appearances brought together a
+          recognisable visual style and a doll-inspired presentation.
+        </p>
 
-      <p>
-        Every image tells a story. Every identity leaves an impression.
-      </p>
+      </section>
 
-      <a class="back-link" href="./beauty-culture.html">
-        ← BACK TO THE FEATURE
-      </a>
+      <section class="article-section">
 
-    </section>
+        <div class="section-number">02 — THE INSPIRATION</div>
+
+        <h2>The Barbie Inspiration</h2>
+
+        <p>
+          The Barbie influence is central to Dilila's visual identity.
+          From the styling to the overall presentation, her look draws
+          on the familiar visual language of a fashion doll.
+        </p>
+
+        <p>
+          Rather than blending into conventional beauty trends, her
+          aesthetic creates a distinctive image that audiences can
+          immediately recognise.
+        </p>
+
+      </section>
+
+      <section class="article-section">
+
+        <div class="section-number">03 — THE IDENTITY</div>
+
+        <h2>The Aesthetic Identity</h2>
+
+        <p>
+          An aesthetic can become a signature. In Dilila's case, the
+          doll-inspired image is a defining visual element of her
+          public persona.
+        </p>
+
+        <p>
+          Her story offers an interesting look at the relationship
+          between beauty, self-presentation and the identities people
+          create in the public eye.
+        </p>
+
+      </section>
+
+      <!-- CLOSING -->
+
+      <section class="article-section closing">
+
+        <div class="section-number">04 — THE FINAL NOTE</div>
+
+        <p>
+          Every image tells a story. Every identity leaves an impression.
+        </p>
+
+        <a class="back-link" href="./beauty-culture.html">
+          ← BACK TO THE FEATURE
+        </a>
+
+      </section>
+
+    </article>
 
   </main>
 
