@@ -122,9 +122,15 @@ h1 {
   margin-top: 10px;
 }
 
+/* ARTICLE CONTENT */
+
 .story {
   max-width: 720px;
   margin: 65px auto;
+}
+
+.story-section {
+  margin-bottom: 55px;
 }
 
 .label {
@@ -132,6 +138,14 @@ h1 {
   font-size: 10px;
   letter-spacing: 3px;
   margin-bottom: 25px;
+}
+
+.story h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: normal;
+  line-height: 1.25;
+  margin-bottom: 22px;
 }
 
 .story p {
@@ -152,14 +166,15 @@ blockquote {
   line-height: 1.5;
 }
 
-/* VIDEOS */
+/* FEATURED VIDEOS */
 
 .video-section {
-  margin-top: 75px;
+  max-width: 900px;
+  margin: 85px auto 0;
 }
 
 .video-heading {
-  margin-bottom: 25px;
+  margin-bottom: 30px;
 }
 
 .video-heading span {
@@ -236,7 +251,7 @@ blockquote {
 .endline {
   border-top: 1px solid var(--line);
   padding-top: 25px;
-  margin-top: 70px;
+  margin-top: 80px;
   display: flex;
   justify-content: space-between;
   color: var(--muted);
@@ -275,6 +290,10 @@ footer a {
     font-size: 29px;
   }
 
+  .story h2 {
+    font-size: 29px;
+  }
+
   .story p {
     font-size: 16px;
   }
@@ -298,13 +317,19 @@ footer a {
 
 <a class="back" href="./index.html">← BACK TO MIDNIGHT NEWS</a>
 
+<!-- INTRODUCTION -->
+
 <section class="intro">
+
   <div class="category">TRAVEL · PEOPLE · INSPIRATION</div>
 
   <h1>MY FAVOURITE<br>TRAVEL INFLUENCER</h1>
 
   <div class="subtitle">AMANDA KING · TRAVEL CREATOR</div>
+
 </section>
+
+<!-- COVER IMAGE -->
 
 <div class="cover-wrap">
   <img
@@ -315,35 +340,49 @@ footer a {
 
 <div class="caption">A MIDNIGHT NEWS EDITORIAL FEATURE</div>
 
+<!-- MAIN STORY -->
+
 <article class="story">
 
-  <div class="label">THE STORY</div>
+  <section class="story-section">
 
-  <p>
-    Travel is more than visiting beautiful places. It is about
-    discovering new cultures, collecting experiences and seeing
-    the world from a different perspective.
-  </p>
+    <div class="label">01 — THE STORY</div>
 
-  <p>
-    Amanda King is a travel creator whose journeys offer a glimpse
-    into destinations, everyday discoveries and the little details
-    that make travelling memorable. Her content celebrates the
-    experience of exploring somewhere new.
-  </p>
+    <h2>More Than Just Travelling</h2>
 
-  <blockquote>
-    “The world is full of places waiting to become your favourite.”
-  </blockquote>
+    <p>
+      Travel is more than visiting beautiful places. It is about
+      discovering new cultures, collecting experiences and seeing
+      the world from a different perspective.
+    </p>
+
+    <p>
+      Amanda King is a travel creator whose journeys offer a glimpse
+      into destinations, everyday discoveries and the little details
+      that make travelling memorable. Her content celebrates the
+      experience of exploring somewhere new.
+    </p>
+
+  </section>
+
+  <section class="story-section">
+
+    <div class="label">02 — A DIFFERENT PERSPECTIVE</div>
+
+    <blockquote>
+      “The world is full of places waiting to become your favourite.”
+    </blockquote>
+
+  </section>
 
 </article>
 
-<!-- AMANDA'S VIDEOS -->
+<!-- FEATURED VIDEOS -->
 
 <section class="video-section">
 
   <div class="video-heading">
-    <span>WATCH · EXPLORE</span>
+    <span>03 — WATCH & EXPLORE</span>
     <h2>Featured Videos</h2>
   </div>
 
@@ -383,6 +422,7 @@ footer a {
         </a>
 
       </div>
+
     </article>
 
     <!-- VIDEO 02 -->
@@ -416,11 +456,14 @@ footer a {
         </a>
 
       </div>
+
     </article>
 
   </div>
 
 </section>
+
+<!-- END -->
 
 <div class="endline">
   <span>MIDNIGHT NEWS</span>
