@@ -4,12 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>The Aesthetic Identity — Dilila | MIDNIGHT.NEWS</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Dilila — The Beauty of a Real-Life Barbie | MIDNIGHT.NEWS">
+<title>Dilila — MIDNIGHT.NEWS</title>
 
 <style>
 * {
@@ -19,8 +15,7 @@
 }
 
 :root {
-  --bg: #262626;
-  --panel: #191c19;
+  --bg: #000000;
   --green: #78d99a;
   --white: #f3f2ec;
   --muted: #92988f;
@@ -30,8 +25,7 @@
 body {
   background: var(--bg);
   color: var(--white);
-  font-family: 'DM Sans', sans-serif;
-  line-height: 1.8;
+  font-family: Arial, sans-serif;
 }
 
 a {
@@ -40,153 +34,191 @@ a {
 }
 
 header {
+  padding: 25px 7%;
+  border-bottom: 1px solid var(--line);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 25px 7%;
-  border-bottom: 1px solid var(--line);
 }
 
 .logo {
-  color: var(--white);
-  font-family: 'DM Mono', monospace;
-  font-size: 13px;
-  letter-spacing: 2px;
+  font-family: Georgia, serif;
+  font-size: 27px;
+  letter-spacing: 4px;
+  color: var(--green);
 }
 
 .header-note {
   color: var(--muted);
-  font-family: 'DM Mono', monospace;
   font-size: 10px;
-  letter-spacing: 1.5px;
+  letter-spacing: 2px;
 }
 
 main {
-  max-width: 1000px;
-  width: 86%;
-  margin: 65px auto 100px;
+  width: 88%;
+  max-width: 1050px;
+  margin: auto;
+  padding: 40px 0 80px;
 }
 
 .back {
-  display: inline-block;
   color: var(--green);
-  font-family: 'DM Mono', monospace;
   font-size: 11px;
   letter-spacing: 1px;
-  margin-bottom: 45px;
 }
 
-.back:hover {
-  color: var(--white);
+.intro {
+  padding: 50px 0 35px;
+}
+
+.eyebrow {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
 }
 
 .category {
   color: var(--green);
-  font-family: 'DM Mono', monospace;
   font-size: 10px;
   letter-spacing: 2px;
-  margin-bottom: 18px;
+  margin-bottom: 22px;
 }
 
 h1 {
-  font-family: 'Playfair Display', serif;
-  font-weight: 400;
-  font-size: clamp(35px, 6vw, 65px);
-  line-height: 1.12;
-  letter-spacing: -1px;
-  max-width: 850px;
+  font-family: Georgia, serif;
+  font-size: clamp(40px, 7vw, 76px);
+  font-weight: normal;
+  line-height: 1.08;
   margin-bottom: 20px;
 }
 
 .subtitle {
   color: var(--muted);
-  font-family: 'DM Mono', monospace;
   font-size: 11px;
-  letter-spacing: 1.5px;
-  margin-bottom: 25px;
+  letter-spacing: 2px;
 }
 
-.intro {
-  color: #b9b9b0;
-  font-size: 14px;
-  max-width: 720px;
-  margin-bottom: 42px;
-}
+/* COMPLETE EDITORIAL BOX */
 
-.hero-image-wrap {
+.feature-box {
   width: 100%;
-  background: var(--panel);
+  border: 1px solid var(--line);
+  background: #000;
+}
+
+/* COVER IMAGE */
+
+.cover-wrap {
+  position: relative;
+  width: 100%;
+  height: 380px;
   overflow: hidden;
-  margin-bottom: 50px;
+  background: #080808;
 }
 
-.hero-image {
-  width: 100%;
+.cover-wrap::before {
+  content: "";
+  position: absolute;
+  inset: -20px;
+  background: url("./dilila-feature-landscape.png") center/cover;
+  filter: blur(25px) brightness(.5);
+}
+
+.cover {
+  position: relative;
   display: block;
-  height: auto;
-  object-fit: cover;
-  filter: brightness(72%) contrast(108%);
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
-.article {
-  max-width: 720px;
-  margin: 0 auto;
+/* STORY CONTENT */
+
+.story-content {
+  padding: 32px 35px 35px;
 }
 
-.article p {
-  color: #d0d0c8;
-  font-size: 14px;
-  line-height: 1.9;
-  margin-bottom: 22px;
+.story-content p {
+  color: #c6c6c0;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 16px;
 }
 
 blockquote {
   border-left: 2px solid var(--green);
-  padding: 18px 25px;
-  margin: 38px 0 45px;
+  padding-left: 22px;
+  margin: 25px 0;
   color: var(--green);
-  font-family: 'Playfair Display', serif;
+  font-family: Georgia, serif;
   font-size: 23px;
-  line-height: 1.6;
+  font-style: italic;
+  line-height: 1.5;
 }
 
 .editorial-note {
-  border-top: 1px solid var(--line);
-  padding-top: 25px;
-  margin-top: 55px;
-  color: var(--muted);
-  font-family: 'DM Mono', monospace;
+  color: #666b65;
+  font-family: monospace;
   font-size: 10px;
-  letter-spacing: 1.5px;
+  letter-spacing: 2px;
+  margin-top: 25px;
 }
 
-footer {
+/* FOOTER */
+
+.endline {
   border-top: 1px solid var(--line);
-  padding: 25px 7%;
+  padding-top: 25px;
+  margin-top: 80px;
   display: flex;
   justify-content: space-between;
   color: var(--muted);
-  font-family: 'DM Mono', monospace;
   font-size: 10px;
   letter-spacing: 1px;
 }
 
-@media (max-width: 600px) {
+footer {
+  border-top: 1px solid var(--line);
+  padding: 30px 7%;
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+footer a {
+  color: var(--green);
+}
+
+@media(max-width:650px) {
   header {
-    padding: 20px 6%;
+    padding: 22px 5%;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .header-note {
+    font-size: 8px;
   }
 
   main {
-    width: 88%;
-    margin-top: 42px;
+    width: 90%;
   }
 
-  .back {
-    margin-bottom: 35px;
+  .cover-wrap {
+    height: 300px;
   }
 
-  .hero-image-wrap {
-    margin-bottom: 38px;
+  .story-content {
+    padding: 25px 20px;
+  }
+
+  .story-content p {
+    font-size: 14px;
   }
 
   blockquote {
@@ -194,7 +226,6 @@ footer {
   }
 
   footer {
-    padding: 22px 6%;
     gap: 15px;
     flex-wrap: wrap;
   }
@@ -205,58 +236,42 @@ footer {
 <body>
 
 <header>
-  <a class="logo" href="https://chrissy-xin.github.io/MIDNIGHT.NEWS/">
-    MIDNIGHT.NEWS
-  </a>
-
-  <span class="header-note">
-    EVERY HOUR HAS A STORY.
-  </span>
+  <a class="logo" href="./index.html">MIDNIGHT.NEWS</a>
+  <span class="header-note">EVERY HOUR HAS A STORY.</span>
 </header>
 
 <main>
 
-  <a class="back" href="./beauty-culture.html">
-    ← BACK TO BEAUTY &amp; CULTURE
-  </a>
+<a class="back" href="./beauty-culture.html">← BACK TO BEAUTY & CULTURE</a>
 
-  <!-- FEATURE INTRODUCTION -->
+<section class="intro">
 
-  <section>
+  <div class="eyebrow">BEAUTY · CULTURE · IDENTITY</div>
 
-    <div class="category">
-      Beauty · Culture · Identity
-    </div>
+  <div class="category">Beauty · Culture · Identity</div>
 
-    <h1>
-      THE AESTHETIC IDENTITY
-    </h1>
+  <h1>DILILA — THE BEAUTY OF A REAL-LIFE BARBIE</h1>
 
-    <div class="subtitle">
-      DILILA · 迪丽拉
-    </div>
+  <div class="subtitle">DILILA · 迪丽拉</div>
 
-    <p class="intro">
-      Some people follow beauty trends. Others create an identity
-      that becomes instantly recognisable. Discover the aesthetic,
-      the inspiration and the identity behind the image.
-    </p>
+</section>
 
-  </section>
+<!-- COMPLETE EDITORIAL BOX -->
 
-  <!-- FEATURE IMAGE -->
+<section class="feature-box">
 
-  <div class="hero-image-wrap">
+  <!-- COVER IMAGE -->
+
+  <div class="cover-wrap">
     <img
-      class="hero-image"
+      class="cover"
       src="./dilila-feature-landscape.png"
-      alt="Dilila feature photograph"
-    >
+      alt="Dilila — 迪丽拉">
   </div>
 
-  <!-- ARTICLE CONTENT -->
+  <!-- STORY CONTENT -->
 
-  <article class="article">
+  <article class="story-content">
 
     <p>
       Dilila's public image introduced an aesthetic that stood apart
@@ -293,16 +308,23 @@ footer {
     </blockquote>
 
     <div class="editorial-note">
-      MIDNIGHT NEWS · BEAUTY · CULTURE
+      A MIDNIGHT NEWS EDITORIAL FEATURE
     </div>
 
   </article>
 
+</section>
+
+<div class="endline">
+  <span>MIDNIGHT.NEWS · BEAUTY</span>
+  <span>CULTURE · IDENTITY</span>
+</div>
+
 </main>
 
 <footer>
-  <span>MIDNIGHT.NEWS</span>
-  <span>© 2026 MIDNIGHT.NEWS</span>
+  <span>© 2026 XIN ASIA / MIDNIGHT.NEWS</span>
+  <a href="./index.html">BACK TO HOMEPAGE ↑</a>
 </footer>
 
 </body>
