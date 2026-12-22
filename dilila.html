@@ -2,353 +2,308 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dilila — MIDNIGHT.NEWS</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<title>The Aesthetic Identity — Dilila | MIDNIGHT.NEWS</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 
-    body {
-      background: #262626;
-      color: #f3f2ec;
-      font-family: 'DM Sans', sans-serif;
-      line-height: 1.8;
-    }
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 25px 7%;
-      border-bottom: 1px solid #414141;
-    }
+:root {
+  --bg: #262626;
+  --panel: #191c19;
+  --green: #78d99a;
+  --white: #f3f2ec;
+  --muted: #92988f;
+  --line: #414141;
+}
 
-    .logo {
-      color: #f3f2ec;
-      text-decoration: none;
-      font-family: 'DM Mono', monospace;
-      font-size: 13px;
-      letter-spacing: 2px;
-    }
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.8;
+}
 
-    .header-label {
-      color: #92988f;
-      font-family: 'DM Mono', monospace;
-      font-size: 10px;
-      letter-spacing: 1.5px;
-    }
+a {
+  color: inherit;
+  text-decoration: none;
+}
 
-    main {
-      max-width: 1000px;
-      width: 86%;
-      margin: 65px auto 100px;
-    }
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 7%;
+  border-bottom: 1px solid var(--line);
+}
 
-    .back-top {
-      display: inline-block;
-      color: #78d99a;
-      text-decoration: none;
-      font-family: 'DM Mono', monospace;
-      font-size: 11px;
-      letter-spacing: 1px;
-      margin-bottom: 45px;
-    }
+.logo {
+  color: var(--white);
+  font-family: 'DM Mono', monospace;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
 
-    .back-top:hover,
-    .back-link:hover {
-      color: #f3f2ec;
-    }
+.header-note {
+  color: var(--muted);
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
 
-    .intro {
-      margin-bottom: 35px;
-    }
+main {
+  max-width: 1000px;
+  width: 86%;
+  margin: 65px auto 100px;
+}
 
-    .category {
-      color: #78d99a;
-      font-family: 'DM Mono', monospace;
-      font-size: 10px;
-      letter-spacing: 2px;
-      margin-bottom: 18px;
-    }
+.back {
+  display: inline-block;
+  color: var(--green);
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-bottom: 45px;
+}
 
-    h1 {
-      font-family: 'Playfair Display', serif;
-      font-weight: 400;
-      font-size: clamp(35px, 6vw, 65px);
-      line-height: 1.12;
-      letter-spacing: -1px;
-      max-width: 850px;
-      margin-bottom: 22px;
-    }
+.back:hover {
+  color: var(--white);
+}
 
-    .subtitle {
-      color: #92988f;
-      font-family: 'DM Mono', monospace;
-      font-size: 10px;
-      letter-spacing: 1.5px;
-    }
+.category {
+  color: var(--green);
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
 
-    .intro-text {
-      color: #b9b9b0;
-      font-size: 14px;
-      max-width: 680px;
-      margin-top: 25px;
-    }
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: clamp(35px, 6vw, 65px);
+  line-height: 1.12;
+  letter-spacing: -1px;
+  max-width: 850px;
+  margin-bottom: 20px;
+}
 
-    .hero-image-wrap {
-      width: 100%;
-      margin-bottom: 65px;
-      background: #191c19;
-      overflow: hidden;
-    }
+.subtitle {
+  color: var(--muted);
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  margin-bottom: 25px;
+}
 
-    .hero-image {
-      width: 100%;
-      display: block;
-      object-fit: cover;
-      filter: brightness(72%) contrast(108%);
-    }
+.intro {
+  color: #b9b9b0;
+  font-size: 14px;
+  max-width: 720px;
+  margin-bottom: 42px;
+}
 
-    .image-caption {
-      text-align: right;
-      color: #92988f;
-      font-family: 'DM Mono', monospace;
-      font-size: 9px;
-      letter-spacing: 1px;
-      margin-top: 12px;
-    }
+.hero-image-wrap {
+  width: 100%;
+  background: var(--panel);
+  overflow: hidden;
+  margin-bottom: 50px;
+}
 
-    .article-section {
-      max-width: 720px;
-      margin: 0 auto 55px;
-    }
+.hero-image {
+  width: 100%;
+  display: block;
+  height: auto;
+  object-fit: cover;
+  filter: brightness(72%) contrast(108%);
+}
 
-    .section-number {
-      color: #78d99a;
-      font-family: 'DM Mono', monospace;
-      font-size: 10px;
-      letter-spacing: 2px;
-      margin-bottom: 14px;
-    }
+.article {
+  max-width: 720px;
+  margin: 0 auto;
+}
 
-    h2 {
-      font-family: 'Playfair Display', serif;
-      font-size: 32px;
-      font-weight: 400;
-      line-height: 1.3;
-      margin-bottom: 22px;
-    }
+.article p {
+  color: #d0d0c8;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 22px;
+}
 
-    .article-section p {
-      color: #d0d0c8;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
+blockquote {
+  border-left: 2px solid var(--green);
+  padding: 18px 25px;
+  margin: 38px 0 45px;
+  color: var(--green);
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  line-height: 1.6;
+}
 
-    .closing {
-      border-top: 1px solid #414141;
-      padding-top: 30px;
-      margin-top: 70px;
-    }
+.editorial-note {
+  border-top: 1px solid var(--line);
+  padding-top: 25px;
+  margin-top: 55px;
+  color: var(--muted);
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
 
-    .closing p {
-      font-family: 'Playfair Display', serif;
-      font-size: 21px;
-      color: #f3f2ec;
-      line-height: 1.6;
-    }
+footer {
+  border-top: 1px solid var(--line);
+  padding: 25px 7%;
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
 
-    .back-link {
-      display: inline-block;
-      color: #78d99a;
-      text-decoration: none;
-      font-family: 'DM Mono', monospace;
-      font-size: 11px;
-      letter-spacing: 1px;
-      margin-top: 20px;
-    }
+@media (max-width: 600px) {
+  header {
+    padding: 20px 6%;
+  }
 
-    footer {
-      border-top: 1px solid #414141;
-      padding: 25px 7%;
-      display: flex;
-      justify-content: space-between;
-      color: #92988f;
-      font-family: 'DM Mono', monospace;
-      font-size: 10px;
-      letter-spacing: 1px;
-    }
+  main {
+    width: 88%;
+    margin-top: 42px;
+  }
 
-    @media (max-width: 600px) {
-      header {
-        padding: 20px 6%;
-      }
+  .back {
+    margin-bottom: 35px;
+  }
 
-      main {
-        width: 88%;
-        margin-top: 42px;
-      }
+  .hero-image-wrap {
+    margin-bottom: 38px;
+  }
 
-      .back-top {
-        margin-bottom: 35px;
-      }
+  blockquote {
+    font-size: 20px;
+  }
 
-      .hero-image-wrap {
-        margin-bottom: 45px;
-      }
-
-      h2 {
-        font-size: 27px;
-      }
-
-      footer {
-        padding: 22px 6%;
-        gap: 15px;
-        flex-wrap: wrap;
-      }
-    }
-  </style>
+  footer {
+    padding: 22px 6%;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <a class="logo" href="https://chrissy-xin.github.io/MIDNIGHT.NEWS/">
-      MIDNIGHT.NEWS
-    </a>
-    <span class="header-label">CULTURE &amp; IDENTITY</span>
-  </header>
+<header>
+  <a class="logo" href="https://chrissy-xin.github.io/MIDNIGHT.NEWS/">
+    MIDNIGHT.NEWS
+  </a>
 
-  <main>
+  <span class="header-note">
+    EVERY HOUR HAS A STORY.
+  </span>
+</header>
 
-    <a class="back-top" href="./beauty-culture.html">
-      ← BACK TO BEAUTY &amp; CULTURE
-    </a>
+<main>
 
-    <!-- INTRODUCTION -->
+  <a class="back" href="./beauty-culture.html">
+    ← BACK TO BEAUTY &amp; CULTURE
+  </a>
 
-    <section class="intro">
+  <!-- FEATURE INTRODUCTION -->
 
-      <div class="category">03 / BEAUTY &amp; CULTURE</div>
+  <section>
 
-      <h1>DILILA — THE BEAUTY OF A REAL-LIFE BARBIE</h1>
-
-      <div class="subtitle">DILILA · 迪丽拉</div>
-
-      <p class="intro-text">
-        A closer look at Dilila (迪丽拉), her distinctive doll-inspired
-        aesthetic and the visual identity that made her recognisable.
-      </p>
-
-    </section>
-
-    <!-- FEATURE IMAGE -->
-
-    <div class="hero-image-wrap">
-
-      <img
-        class="hero-image"
-        src="./dilila-feature-landscape.png"
-        alt="Dilila feature photograph"
-      >
-
+    <div class="category">
+      Beauty · Culture · Identity
     </div>
 
-    <div class="image-caption">
-      A MIDNIGHT NEWS EDITORIAL FEATURE
+    <h1>
+      THE AESTHETIC IDENTITY
+    </h1>
+
+    <div class="subtitle">
+      DILILA · 迪丽拉
     </div>
 
-    <!-- ARTICLE -->
+    <p class="intro">
+      Some people follow beauty trends. Others create an identity
+      that becomes instantly recognisable. Discover the aesthetic,
+      the inspiration and the identity behind the image.
+    </p>
 
-    <article>
+  </section>
 
-      <section class="article-section">
+  <!-- FEATURE IMAGE -->
 
-        <div class="section-number">01 — FIRST IMPRESSIONS</div>
+  <div class="hero-image-wrap">
+    <img
+      class="hero-image"
+      src="./dilila-feature-landscape.png"
+      alt="Dilila feature photograph"
+    >
+  </div>
 
-        <h2>Her First Appearances</h2>
+  <!-- ARTICLE CONTENT -->
 
-        <p>
-          Dilila's public image introduced an aesthetic that stood apart
-          from the ordinary. Her appearances brought together a
-          recognisable visual style and a doll-inspired presentation.
-        </p>
+  <article class="article">
 
-      </section>
+    <p>
+      Dilila's public image introduced an aesthetic that stood apart
+      from the ordinary. Her appearances brought together a
+      recognisable visual style and a doll-inspired presentation.
+    </p>
 
-      <section class="article-section">
+    <p>
+      The Barbie influence is central to Dilila's visual identity.
+      From the styling to the overall presentation, her look draws
+      on the familiar visual language of a fashion doll.
+    </p>
 
-        <div class="section-number">02 — THE INSPIRATION</div>
+    <p>
+      Rather than blending into conventional beauty trends, her
+      aesthetic creates a distinctive image that audiences can
+      immediately recognise.
+    </p>
 
-        <h2>The Barbie Inspiration</h2>
+    <p>
+      An aesthetic can become a signature. In Dilila's case, the
+      doll-inspired image is a defining visual element of her
+      public persona.
+    </p>
 
-        <p>
-          The Barbie influence is central to Dilila's visual identity.
-          From the styling to the overall presentation, her look draws
-          on the familiar visual language of a fashion doll.
-        </p>
+    <p>
+      Her story offers an interesting look at the relationship
+      between beauty, self-presentation and the identities people
+      create in the public eye.
+    </p>
 
-        <p>
-          Rather than blending into conventional beauty trends, her
-          aesthetic creates a distinctive image that audiences can
-          immediately recognise.
-        </p>
+    <blockquote>
+      “Every image tells a story. Every identity leaves an impression.”
+    </blockquote>
 
-      </section>
+    <div class="editorial-note">
+      MIDNIGHT NEWS · BEAUTY · CULTURE
+    </div>
 
-      <section class="article-section">
+  </article>
 
-        <div class="section-number">03 — THE IDENTITY</div>
+</main>
 
-        <h2>The Aesthetic Identity</h2>
-
-        <p>
-          An aesthetic can become a signature. In Dilila's case, the
-          doll-inspired image is a defining visual element of her
-          public persona.
-        </p>
-
-        <p>
-          Her story offers an interesting look at the relationship
-          between beauty, self-presentation and the identities people
-          create in the public eye.
-        </p>
-
-      </section>
-
-      <!-- CLOSING -->
-
-      <section class="article-section closing">
-
-        <div class="section-number">04 — THE FINAL NOTE</div>
-
-        <p>
-          Every image tells a story. Every identity leaves an impression.
-        </p>
-
-        <a class="back-link" href="./beauty-culture.html">
-          ← BACK TO THE FEATURE
-        </a>
-
-      </section>
-
-    </article>
-
-  </main>
-
-  <footer>
-    <span>© XIN ASIA</span>
-    <span>MIDNIGHT.NEWS — EVERY HOUR HAS A STORY.</span>
-  </footer>
+<footer>
+  <span>MIDNIGHT.NEWS</span>
+  <span>© 2026 MIDNIGHT.NEWS</span>
+</footer>
 
 </body>
 </html>
